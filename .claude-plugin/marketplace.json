@@ -1,0 +1,16 @@
+{
+  "name": "work-rules",
+  "owner": {
+    "name": "Zile Fan"
+  },
+  "plugins": [
+    {
+      "name": "work-rules",
+      "source": "./plugins/work-rules",
+      "description": "Zile's working habits for Claude Code: rules, new-project, wrap-up and a short guide."
+    }
+  ],
+  "metadata": {
+    "description": "Zile's working habits for Claude Code: rules, new-project, wrap-up and a short guide."
+  }
+}

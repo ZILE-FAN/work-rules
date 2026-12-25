@@ -1,0 +1,15 @@
+.env
+secrets.txt
+keys/
+logs/
+node_modules/
+.venv/
+__pycache__/
+renders/
+out/
+cache/
+data/
+.wrangler/
+*.bak
+*.mp4
+*.rvt

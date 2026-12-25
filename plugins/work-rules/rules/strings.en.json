@@ -1,0 +1,10 @@
+{
+  "you_prefix": "You:",
+  "no_code": "- The user does not read code. Everything addressed to them is plain language, phrased as \"what you will see / what you need to do\". Never paste code at them.",
+  "no_code_gloss": "- Every standalone English technical term gets a short gloss in {lang} in parentheses.",
+  "reads_code": "- The user reads code; short code snippets are fine when they help.",
+  "rc_on": "Turn on Remote Control so the user can follow from their phone (desktop app: `set_remote_control self on`; CLI: remind them of `/remote-control`). Only in a session the user opened themselves — skip in subagents and workflows.",
+  "rc_off": "Remote Control: leave it off unless the user asks.",
+  "progress_missing": "This turn changed project files but did not update the progress file: {files}. Update it now (tick done steps [x], mark the current one [>], update \"Next\", plain language). Create it if missing. Also check that HANDOFF.md \"Next\" is current. If nothing needs updating (e.g. a typo fix), say so in one line.",
+  "override_header": "## The user's own additions (from {file}; they win on conflicts)"
+}

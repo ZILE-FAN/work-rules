@@ -1,0 +1,10 @@
+{
+  "you_prefix": "你：",
+  "no_code": "- The user does not read code. Everything addressed to them is plain language, phrased as \"what you will see / what you need to do\". Never paste code at them.",
+  "no_code_gloss": "- Every standalone English technical term gets a short gloss in {lang} in parentheses, e.g. Worker（服务端代码）.",
+  "reads_code": "- The user reads code; short code snippets are fine when they help.",
+  "rc_on": "Turn on Remote Control so the user can follow from their phone (desktop app: `set_remote_control self on`; CLI: remind them of `/remote-control`). Only in a session the user opened themselves — skip in subagents and workflows.",
+  "rc_off": "Remote Control: leave it off unless the user asks.",
+  "progress_missing": "这一轮改了项目文件，但没更新进度文件：{files}。现在顺手改一下（做完的步骤打 [x]、正在做的标 [>]、改「下一步」，大白话）；没有就新建一个。也检查 HANDOFF.md「▶ 下一步」改了没有。真的不用改（比如只是修错字），回一句说明就行。",
+  "override_header": "## The user's own additions (from {file}; they win on conflicts)"
+}

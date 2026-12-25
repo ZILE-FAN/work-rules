@@ -1,0 +1,33 @@
+{
+  "description": "work-rules: hand the rules to Claude at session start, remind about the progress file.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/inject-rules.js"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/progress-reminder.js"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "work-rules",
+  "version": "0.2.0",
+  "description": "Zile's way of working with Claude: one task per session, all requirements in one message, options before action, handoff and progress files, wrap-up.",
+  "author": {
+    "name": "Zile Fan"
+  },
+  "keywords": [
+    "workflow",
+    "rules",
+    "handoff",
+    "habits"
+  ],
+  "userConfig": {
+    "user_name": {
+      "type": "string",
+      "title": "Your name",
+      "description": "What Claude should call you.",
+      "default": "the user"
+    },
+    "reply_language": {
+      "type": "string",
+      "title": "Reply language",
+      "description": "Language Claude talks to you in and writes progress / handoff files in, e.g. English, Chinese.",
+      "default": "English"
+    },
+    "reads_code": {
+      "type": "boolean",
+      "title": "Do you read code?",
+      "description": "Off: Claude explains in plain language and never pastes code at you.",
+      "default": true
+    },
+    "projects_root": {
+      "type": "directory",
+      "title": "Projects folder",
+      "description": "The folder that holds all your projects (one sub-folder each).",
+      "required": true
+    },
+    "progress_file": {
+      "type": "string",
+      "title": "Progress file name",
+      "description": "Name of the plain-language progress file in each project, e.g. PROGRESS.md.",
+      "default": "PROGRESS.md"
+    },
+    "remote_control": {
+      "type": "boolean",
+      "title": "Turn on Remote Control each session",
+      "description": "Claude switches on Remote Control at session start so you can follow from your phone.",
+      "default": true
+    },
+    "progress_reminder": {
+      "type": "boolean",
+      "title": "Progress reminder",
+      "description": "Remind Claude once when a turn changed a project but not its progress file.",
+      "default": true
+    },
+    "ambition": {
+      "type": "boolean",
+      "title": "Ambition mode",
+      "description": "When you plan something new, Claude first shows a 2x / 10x / 100x version of the idea.",
+      "default": true
+    }
+  },
+  "homepage": "https://zilefan.com/ai",
+  "repository": "https://github.com/ZILE-FAN/work-rules"
+}
