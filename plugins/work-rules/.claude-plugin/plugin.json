@@ -1,6 +1,6 @@
 {
   "name": "work-rules",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Zile's way of working with Claude: one task per session, all requirements in one message, options before action, handoff and progress files, wrap-up.",
   "author": {
     "name": "Zile Fan"

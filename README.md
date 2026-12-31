@@ -14,13 +14,14 @@ Zile's way of working with Claude, as a plugin. **[教程 / Guide: zilefan.com/a
 - 大活先把需求一次问全，小问题提醒你去普通聊天里问
 - 一次对话只做一件你能验收的事，上下文用到三成左右提醒你换新对话
 - 动手前先给选项，先说会碰到哪些已有的东西
+- 反复调整后你满意的做法，自动记下来，下次直接用
 - 收尾时写好交接，下次说「继续某某项目」就能接上
 
 三个命令：`/work-rules:guide` 教你用，`/work-rules:new-project` 建新项目，`/work-rules:wrap-up` 收尾。
 
 想加自己的规矩：写进 `~/.claude/work-rules.override.md`，冲突时以你的为准。
 
-更新：`claude plugin marketplace update work-rules`，再 `claude plugin update work-rules@work-rules`。卸载：`claude plugin uninstall work-rules@work-rules`。
+自动更新：安装时选「要」就行。手动更新：`claude plugin marketplace update work-rules`，再 `claude plugin update work-rules@work-rules`。卸载：`claude plugin uninstall work-rules@work-rules`。
 
 ## English
 
@@ -34,12 +35,13 @@ From the next session on, Claude will:
 - ask for everything a big job needs in one go, and point small questions to normal chat
 - do one testable thing per session, and suggest a fresh one at about 30% context
 - offer options before acting, and say what existing things it will touch
+- write down what finally worked after several rounds, and reuse it next time
 - leave a handoff note, so "continue <project>" is enough next time
 
 Three commands: `/work-rules:guide` teaches the habits, `/work-rules:new-project` starts a project, `/work-rules:wrap-up` ends a session.
 
 Your own rules go in `~/.claude/work-rules.override.md`; they win on conflicts.
 
-Update: `claude plugin marketplace update work-rules`, then `claude plugin update work-rules@work-rules`. Uninstall: `claude plugin uninstall work-rules@work-rules`.
+Automatic updates: say yes when it asks during install. By hand: `claude plugin marketplace update work-rules`, then `claude plugin update work-rules@work-rules`. Uninstall: `claude plugin uninstall work-rules@work-rules`.
 
 Tested on Windows. Mac and Linux should work but have not been tried yet.

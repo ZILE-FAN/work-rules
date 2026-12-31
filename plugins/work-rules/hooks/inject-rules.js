@@ -22,6 +22,8 @@ function render(c) {
     projects_root: c.projects_root,
     progress_file: c.progress_file,
     you_prefix: cfg.str('you_prefix'),
+    cmd: c.cmd || '/work-rules:',
+    solutions_file: c.solutions_file || path.join(c.projects_root, 'SOLUTIONS.md'),
   };
   let out = tpl.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
   if (!c.ambition) out = out.replace(/## 8\. Ambition[\s\S]*$/, '');
@@ -30,8 +32,8 @@ function render(c) {
   return out;
 }
 
-let raw = '';
-process.stdin.on('data', (d) => (raw += d));
+if (require.main === module) {
+process.stdin.resume();
 process.stdin.on('end', () => {
   try {
     const c = cfg.load();
@@ -41,5 +43,6 @@ process.stdin.on('end', () => {
   } catch { /* print nothing */ }
   process.exit(0);
 });
+}
 
 module.exports = { render };
